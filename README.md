@@ -47,5 +47,22 @@ Developer
 **Emmanuel Chibuike Duru**
 Junior AI Automation Developer
 ## Workflow Screenshot
+## Project Architecture
+
+The system connects different services to automate restaurant customer interactions:
+
+- *Vapi:* Handles voice conversations between customers and the AI assistant.
+- *n8n:* Coordinates the automation workflow and processes customer requests.
+- *AI Language Model:* Understands customer enquiries and generates responses.
+- *Google Sheets:* Stores order and reservation information.
+- *Telegram:* Sends business notifications and alerts.
+
+### How the Components Work Together
+
+1. Customers interact with the AI voice agent through Vapi.
+2. The AI assistant understands the customer's request.
+3. n8n processes the required automation.
+4. Relevant order or reservation information is recorded in Google Sheets.
+5. Business notifications are sent through Telegram where configured.
 
 ![Tessy Necessity Kitchen Workflow](tessy-necessity-kitchen-workflow.png)
