@@ -44,7 +44,7 @@ To improve restaurant customer service, simplify order and reservation managemen
 
 Developer
 
-**Emmanuel Chibuike Duru**
+Emmanuel Chibuike Duru
 
 Junior AI Automation Developer
 ## Workflow Screenshot
