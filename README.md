@@ -47,3 +47,6 @@ Developer
 Emmanuel Chibuike Duru
 
 Junior AI Automation Developer
+## Workflow Screenshot
+
+![Tessy Necessity Kitchen Workflow](tessy-necessity-kitchen-workflow.png
