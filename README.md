@@ -50,4 +50,4 @@ Junior AI Automation Developer
 ## Workflow Screenshot
 
 ![Tessy Necessity Kitchen Workflow]
-(tessy-necessity-kitchen-workflow.png
+(tessy-necessity-kitchen-workflow.png.Png
